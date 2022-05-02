@@ -11,16 +11,23 @@
 * Bewegter Ball erkennen
 
 # Team
-Jan, Jannis, Domenic, Anton, Max
+Members: Jan, Jannis, Domenic, Anton, Max
 
 ## Team Ojekterkennung
 Jan & Jannis
 
+### Teamziele
+* 
+
 ## Team Navigation und Mechanik
 Anton, Domenic, Max
+
+### Teamziele
+* 
 
 ## Schnittstelle zwischen den Teams
 * Navigation liefert Kamerbild an Objekterkennung
 * Objekterkennung liefert Koordinaten zurück
+* Möglichst schnelle Rücklieferung der Ball Position
 
 
