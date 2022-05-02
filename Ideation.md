@@ -10,3 +10,17 @@
 * Greifer/Mechanik für das Greifen des Balls
 * Bewegter Ball erkennen
 
+# Team
+Jan, Jannis, Domenic, Anton, Max
+
+## Team Ojekterkennung
+Jan & Jannis
+
+## Team Navigation und Mechanik
+Anton, Domenic, Max
+
+## Schnittstelle zwischen den Teams
+* Navigation liefert Kamerbild an Objekterkennung
+* Objekterkennung liefert Koordinaten zurück
+
+
