@@ -8,4 +8,5 @@
 # Zusatz Ziele
 * Hindernisse erkennen/umfahren --> unterscheiden zwischen Ball und Hindernissen
 * Greifer/Mechanik für das Greifen des Balls
+* Bewegter Ball erkennen
 
