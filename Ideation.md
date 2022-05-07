@@ -19,8 +19,8 @@ Jan & Jannis
 ### Teamziele
 * Ball auf Bild erkennen
 * Mehrere Bälle, nächsten auswählen
-* 1080p Kamera für lange Distanz, Pico FLexx ab unter 4m
-* Algemeine Objekterkennung
+* 1080p Kamera für lange Distanz, Pico Flexx ab unter 4m
+* Allgemeine Objekterkennung
 
 ## Team Navigation und Mechanik
 Anton, Domenic, Max
