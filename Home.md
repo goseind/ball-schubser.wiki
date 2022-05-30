@@ -2,5 +2,5 @@
 
 ## Refer to subpages for details:
 
-> [Project-Goals](Project-Goals)
-> [Ideation](Ideation)
+1. [Project-Goals](Project-Goals)
+2. [Ideation](Ideation)
