@@ -32,5 +32,3 @@ Anton, Domenic, Max
 * Navigation liefert Kamerbild an Objekterkennung
 * Objekterkennung liefert Koordinaten zurück
 * Möglichst schnelle Rücklieferung der Ball Position
-
-
